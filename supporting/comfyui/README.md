@@ -61,7 +61,7 @@ graph TD
 
 ### 1. Test Client Script (`scripts/tools/test_comfy_video.py`)
 
-Submit a video generation prompt, stream progress over WebSocket, and download the resulting MP4:
+Submit a video generation prompt, stream progress over WebSocket, and download the resulting MP4. The default negative prompt is the official Wan 2.1/2.2 recommended list (English rendering of the `ComfyUI_Wan22_T2V.json` template default):
 
 ```powershell
 # Probe queue status
