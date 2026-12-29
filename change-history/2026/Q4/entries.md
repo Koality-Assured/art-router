@@ -10,6 +10,17 @@ Entries newest first. Append via `python scripts/change-history/append_change_hi
 
 
 
+
+### 2026-12-29 — Translate default Wan negative prompt to English
+
+- **Requesting user:** Robbie
+- **AI agent:** OpenCode agent (GLM-5.3 Fast)
+- **User request:** Make the video client default negative prompt English instead of Chinese
+- **Summary:**
+  - Replaced Chinese DEFAULT_NEGATIVE_PROMPT in scripts/tools/test_comfy_video.py with the approved English translation of the official Wan 2.1/2.2 recommended list (source: ComfyUI_Wan22_T2V.json template).
+  - Added provenance comment above the constant and a matching note in supporting/comfyui/README.md.
+  - Validation: pytest 325 passed / 2 skipped; end-to-end 17-frame smoke generation (prompt 19c46f40) produced a 1.06 s h264 MP4 via ffprobe.
+
 ### 2026-10-11 — Add local LLM prompt evaluator pipeline and --refine-llm integration
 
 - **Requesting user:** Robbie
